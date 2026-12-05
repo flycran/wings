@@ -7,7 +7,7 @@ export interface WritingItem {
   href: string
 }
 
-export const writingSyncedAt = '2026.12.04'
+export const writingSyncedAt = '2026.12.05'
 
 export const writing: WritingItem[] = [
   {
