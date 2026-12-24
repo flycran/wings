@@ -16,19 +16,8 @@ export interface Project {
   docs?: string
 }
 
-export interface WingsProject {
-  id: 'wings'
-  index: string
-  title: string
-  description: string
-  linkLabel: string
-  href?: string
-}
-
-export type ProjectEntry = Project | WingsProject
-
 export interface ProjectMeta {
-  id: 'smart-unit' | 'github-gravity' | 'rtk-to-endpoints'
+  id: 'smart-unit' | 'github-gravity' | 'rtk-to-endpoints' | 'swan-lake'
   index: string
   title: string
   year: string

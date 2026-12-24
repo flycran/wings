@@ -1,5 +1,5 @@
 import { m } from '@/paraglide/messages'
-import type { Project, ProjectEntry, ProjectMeta, WingsProject } from '@/types/site'
+import type { Project, ProjectMeta } from '@/types/site'
 
 /** 项目结构数据；subtitle/summary/role 等文案在 messages，按 projects$<index>* 取 */
 const projectMetas: ProjectMeta[] = [
@@ -34,9 +34,17 @@ const projectMetas: ProjectMeta[] = [
     category: 'DEVELOPER TOOL',
     href: 'https://github.com/flycran/rtk-to-endpoints',
   },
+  {
+    id: 'swan-lake',
+    index: '04',
+    title: 'swan-lake',
+    year: '2026',
+    stack: ['TypeScript', 'MCP', 'Node.js'],
+    accent: 'red',
+    category: 'AI TOOLING',
+    href: 'https://github.com/flycran/swan-lake',
+  },
 ]
-
-const wingsMeta = { id: 'wings' as const, index: '04' }
 
 const profileBase = {
   name: 'FLYCRAN',
@@ -72,17 +80,13 @@ export function getSite() {
     { subtitle: m.projects$0Subtitle(), summary: m.projects$0Summary(), role: m.projects$0Role() },
     { subtitle: m.projects$1Subtitle(), summary: m.projects$1Summary(), role: m.projects$1Role() },
     { subtitle: m.projects$2Subtitle(), summary: m.projects$2Summary(), role: m.projects$2Role() },
+    { subtitle: m.projects$3Subtitle(), summary: m.projects$3Summary(), role: m.projects$3Role() },
   ]
 
-  const projects: ProjectEntry[] = [
-    ...projectMetas.map((meta, index): Project => ({ ...meta, ...projectCopy[index] })),
-    {
-      ...wingsMeta,
-      title: m.projects$3Title(),
-      description: m.projects$3Description(),
-      linkLabel: m.projects$3LinkLabel(),
-    },
-  ]
+  const projects: Project[] = projectMetas.map((meta, index) => ({
+    ...meta,
+    ...projectCopy[index],
+  }))
 
   return {
     profile: {
@@ -113,7 +117,5 @@ export function getSite() {
     colophon: { note: m.colophonNote(), builtWith: m.colophonBuiltWith(), year: colophonYear },
   }
 }
-
-export const isWingsProject = (entry: ProjectEntry): entry is WingsProject => entry.id === 'wings'
 
 export { writing, writingSyncedAt } from './writing'

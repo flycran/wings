@@ -43,9 +43,9 @@
   "projects$2Subtitle": "Jump straight from hook to endpoint",
   "projects$2Summary": "Lets RTK Query hooks jump to their endpoint definitions, showing the URL and HTTP method on hover.",
   "projects$2Role": "Author / LSP & extension",
-  "projects$3Title": "Wings / this site",
-  "projects$3Description": "An Astro static site, zero database, paper-craft design system. This page is its own case study: bookmark navigation, paper-crane motion, night-page dark mode.",
-  "projects$3LinkLabel": "This site is the demo",
+  "projects$3Subtitle": "Lanhu designs, exposed to AI over MCP",
+  "projects$3Summary": "Reads Lanhu design data into a normalized virtual DOM with computed styles. AI can run scripts to query layout and styles, then export full images, slices, or any layer.",
+  "projects$3Role": "Author / design & implementation",
 
   "homeAboutTitle": "About me",
   "homeAboutNote": "Why I build tools, and how I work with teams.",

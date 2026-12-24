@@ -43,9 +43,9 @@
   "projects$2Subtitle": "从 hook 直接跳到 endpoint",
   "projects$2Summary": "让 RTK Query 的 hook 可以跳转到 endpoint 定义，hover 时显示 URL 和 HTTP method。",
   "projects$2Role": "作者 / LSP & 扩展",
-  "projects$3Title": "Wings / 本站",
-  "projects$3Description": "Astro 静态站、零数据库、纸感设计系统。这个页面本身也是案例：书签导航、纸鹤动效、夜页深色模式。",
-  "projects$3LinkLabel": "本站即案例",
+  "projects$3Subtitle": "把蓝湖设计稿交给 AI 的 MCP server",
+  "projects$3Summary": "读取蓝湖设计数据，归一化成带计算样式的虚拟 DOM；AI 可按需执行脚本查询布局与样式，导出整图、切图或任意图层。",
+  "projects$3Role": "作者 / 设计 & 实现",
 
   "homeAboutTitle": "关于我",
   "homeAboutNote": "这里讲我为什么做工具、怎么合作。",

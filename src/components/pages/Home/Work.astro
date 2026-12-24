@@ -1,7 +1,6 @@
 ---
 import ProjectCard from '@/components/ProjectCard/ProjectCard.astro'
-import ProjectReference from '@/components/ProjectReference/ProjectReference.astro'
-import { getSite, isWingsProject } from '@/data/site'
+import { getSite } from '@/data/site'
 import { m } from '@/paraglide/messages'
 import Section from './Section.astro'
 
@@ -16,13 +15,7 @@ const site = getSite()
   note={m.homeWorkNote()}
 >
   <div class="p-work-grid">
-    {site.projects.map((project) =>
-      isWingsProject(project) ? (
-        <ProjectReference project={project} />
-      ) : (
-        <ProjectCard project={project} />
-      )
-    )}
+    {site.projects.map((project) => <ProjectCard project={project} />)}
   </div>
 </Section>
 

@@ -1,0 +1,100 @@
+/* swan-lake demo。 */
+.badge {
+  padding: 1px 6px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  padding: 2px 6px;
+  border: 1px solid var(--p-rule);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--p-muted);
+  font-family: var(--p-mono);
+  font-size: 9.5px;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.tabActive {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pane {
+  height: 220px;
+  padding: 10px 11px;
+  border: 1px solid var(--p-rule);
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.025);
+  overflow: auto;
+}
+
+:global(html[data-theme="dark"]) .pane {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.call {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-family: var(--p-mono);
+  font-size: 10.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.code {
+  margin: 0 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--p-rule);
+  color: var(--p-ink);
+  font-family: var(--p-mono);
+  font-size: 9.5px;
+  line-height: 1.7;
+  white-space: pre;
+}
+
+.code > span,
+.output > span {
+  display: block;
+}
+
+.output {
+  margin: 0;
+  color: var(--p-ink);
+  font-family: var(--p-mono);
+  font-size: 9.5px;
+  line-height: 1.7;
+}
+
+.ok {
+  color: var(--p-green);
+}
+
+.warn {
+  color: var(--p-orange);
+}
+
+.muted {
+  color: var(--p-muted);
+}
