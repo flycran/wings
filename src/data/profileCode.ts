@@ -1,4 +1,6 @@
 import codeaw from '../utils/localizeUrl?raw'
+import faviconIdentity from './snippets/favicon-identity.ts.txt?raw'
+import githubGravity from './snippets/github-gravity.ts.txt?raw'
 
 export const codeTabs = [
   {
@@ -9,15 +11,11 @@ export const codeTabs = [
   {
     id: 'github-gravity',
     label: 'github-gravity.ts',
-    code: await fetch(
-      'https://raw.githubusercontent.com/flycran/github-gravity/v1.0.0/src/main.ts'
-    ).then((res) => res.text()),
+    code: githubGravity,
   },
   {
     id: 'unplugin-favicon-identity',
     label: 'favicon-identity.ts',
-    code: await fetch(
-      'https://raw.githubusercontent.com/flycran/unplugin-favicon-identity/v0.2.0/src/index.ts'
-    ).then((res) => res.text()),
+    code: faviconIdentity,
   },
 ]
