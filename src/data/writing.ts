@@ -7,9 +7,16 @@ export interface WritingItem {
   href: string
 }
 
-export const writingSyncedAt = '2026.12.23'
+export const writingSyncedAt = '2026.12.25'
 
 export const writing: WritingItem[] = [
+  {
+    title: '用 Codex 还原蓝湖设计稿：试了 3 个 MCP，踩完坑我选了 star 最少的那个',
+    platform: '掘金',
+    date: '2026.12',
+    tag: 'MCP',
+    href: 'https://juejin.cn/post/7722665847546445851',
+  },
   {
     title: '把贡献图变成会掉落的物理动画：github-gravity 实现笔记',
     platform: '掘金',
@@ -58,12 +65,5 @@ export const writing: WritingItem[] = [
     date: '2025.05',
     tag: '动效',
     href: 'https://juejin.cn/post/7502203192941576211',
-  },
-  {
-    title: 'Vue进阶-深度性能优化',
-    platform: '掘金',
-    date: '2025.05',
-    tag: 'Vue.js',
-    href: 'https://juejin.cn/post/7501187644328673343',
   },
 ]
